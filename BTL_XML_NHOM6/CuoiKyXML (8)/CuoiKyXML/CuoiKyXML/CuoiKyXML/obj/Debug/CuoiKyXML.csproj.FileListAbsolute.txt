@@ -1,0 +1,81 @@
+D:\THXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe.config
+D:\THXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe
+D:\THXML\CuoiKyXML\bin\Debug\CuoiKyXML.pdb
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.AssemblyReference.cache
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.Form1.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.Properties.Resources.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.GenerateResource.cache
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.CoreCompileInputs.cache
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.exe
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.pdb
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.TinhTrang.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLPhong.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLKhach.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHoaDon.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHopDong.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.ThongKe.resources
+D:\THXML\CuoiKyXML\obj\Debug\CuoiKyXML.P101.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe.config
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.pdb
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Form1.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P101.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P102.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P103.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P105.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P106.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Properties.Resources.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHoaDon.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHopDong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLKhach.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLPhong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.ThongKe.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.TinhTrang.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.pdb
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe.config
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.pdb
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Form1.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P101.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P102.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P103.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P105.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P106.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Properties.Resources.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHoaDon.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHopDong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLKhach.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLPhong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.ThongKe.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.TinhTrang.resources
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.pdb
+C:\Users\ASUS\Desktop\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.exe.config
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe.config
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\bin\Debug\CuoiKyXML.pdb
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Form1.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P101.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P102.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P103.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P105.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.P106.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.Properties.Resources.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHoaDon.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLHopDong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLKhach.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.QLPhong.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.ThongKe.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.TinhTrang.resources
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.exe
+C:\Users\ASUS\Desktop\CuoiKyXML (8)\CuoiKyXML\CuoiKyXML\CuoiKyXML\obj\Debug\CuoiKyXML.pdb

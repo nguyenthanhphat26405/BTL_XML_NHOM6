@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8DB5D6CE-1708-4205-85F5-2A574845CEB6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CuoiKyXML</RootNamespace>
+    <AssemblyName>CuoiKyXML</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.SqlClient" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P101.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P101.Designer.cs">
+      <DependentUpon>P101.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P102.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P102.Designer.cs">
+      <DependentUpon>P102.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P103.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P103.Designer.cs">
+      <DependentUpon>P103.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P105.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P105.Designer.cs">
+      <DependentUpon>P105.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P106.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P106.Designer.cs">
+      <DependentUpon>P106.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NavigationHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QLHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLHoaDon.Designer.cs">
+      <DependentUpon>QLHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLHopDong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLHopDong.Designer.cs">
+      <DependentUpon>QLHopDong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLKhach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLKhach.Designer.cs">
+      <DependentUpon>QLKhach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLPhong.Designer.cs">
+      <DependentUpon>QLPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongKe.Designer.cs">
+      <DependentUpon>ThongKe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TinhTrang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TinhTrang.Designer.cs">
+      <DependentUpon>TinhTrang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DatabaseHelper.cs" />
+    <Compile Include="ExportHelper.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P101.resx">
+      <DependentUpon>P101.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P102.resx">
+      <DependentUpon>P102.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P103.resx">
+      <DependentUpon>P103.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P105.resx">
+      <DependentUpon>P105.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P106.resx">
+      <DependentUpon>P106.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QLHoaDon.resx">
+      <DependentUpon>QLHoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLHopDong.resx">
+      <DependentUpon>QLHopDong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLKhach.resx">
+      <DependentUpon>QLKhach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLPhong.resx">
+      <DependentUpon>QLPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongKe.resx">
+      <DependentUpon>ThongKe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TinhTrang.resx">
+      <DependentUpon>TinhTrang.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="QUANLYNHATRO_Create.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z7303975061263_1639786a3461ee99b395677a74141767.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\360_F_571834789_ujYbUnH190iUokdDhZq7GXeTBRgqYVwa.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
